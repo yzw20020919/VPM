@@ -1,3 +1,22 @@
+# VPM中文汉化
+
+本项目基于 [gicstin/VPM 0.6.6](https://github.com/gicstin/VPM/tree/e74d7316e953f40023b59067470486e1570e6e07)，主要提供简体中文界面。
+
+> **维护范围仅限 VPM 汉化。** 欢迎反馈漏译、错译和中文显示问题。本项目不负责修复损坏的 VAR 包、场景、预设或插件，也不提供缺失依赖补全、文件恢复或 VPM 原版故障排查服务。
+
+[下载 VPM中文汉化](https://github.com/yzw20020919/VPM/releases/latest) · [中文版使用说明](https://github.com/yzw20020919/VPM/blob/feature/zh-cn-var-repository/中文版说明.md) · [汉化源码](https://github.com/yzw20020919/VPM/tree/feature/zh-cn-var-repository)
+
+## 本版改动
+
+- **界面汉化**覆盖主菜单、子菜单、右键菜单、筛选器、依赖关系图、播放列表和常用对话框。部分动态提示、Hub 网页和作者提供的内容仍可能显示英文。
+- **自定义 VAR 仓库**可在「仓库设置」中选择已有目录，递归扫描所有子目录，也可恢复默认的 `AllPackages`。切换仓库不会搬迁文件。
+- **文件管理**在自定义仓库下使用文件移动模式，加载和卸载时保留相对子目录。卸载时若目标位置已有同名文件，程序会保留两份并提示处理。
+- **独立缓存**将中文版的包索引和播放列表缓存保存在 `%LOCALAPPDATA%\VPM-zhCN\Cache`。请将中文版放在单独的目录，避免与原版共用 `VPM.json`。
+
+**请从上方发布页下载中文版。** 当前 `main` 分支中 `release/VPM.exe` 是上游原版。下方保留原项目的英文说明。
+
+---
+
 ## Join Our Discord Community
 [![Discord](https://img.shields.io/badge/Chat-Discord-blue?logo=discord)](https://discord.gg/TekWBVsa73)
 
